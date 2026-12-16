@@ -710,3 +710,4 @@ My objective as an SRE is not to promise zero failures, but to minimize customer
 **Final Thought:**
 
 A reliable distributed system is not one where nothing goes wrong. It is one where failures are expected, contained, detected, and recovered from without unnecessarily impacting customers.
+ this is murphys law
